@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập & Thi thử Rung Chuông Vàng - Công an tỉnh Sơn La 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            candRed: '#991b1b',
+            candDarkRed: '#7f1d1d',
+            candGold: '#eab308',
+            candNavy: '#0f172a',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #991b1b 0%, #7f1d1d 60%, #450a0a 100%);
+    }
+    .gold-accent {
+      background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- HEADER BANNER -->
+  <header class="gold-gradient text-white shadow-lg border-b-4 border-yellow-400">
+    <div class="max-w-6xl mx-auto px-4 py-5 sm:py-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5 text-center md:text-left">
+          <!-- Emblem SVG -->
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl gold-accent flex items-center justify-center shadow-md shrink-0 border-2 border-yellow-200">
+            <svg class="w-9 h-9 text-red-900" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z" />
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-red-950/60 border border-yellow-400/40 text-yellow-300 text-xs font-semibold tracking-wide uppercase mb-1">
+              <span>Công an tỉnh Sơn La</span>
+              <span>•</span>
+              <span>KH số 481/KH-CAT-PX03</span>
+            </div>
+            <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight leading-snug text-white">
+              HỘI THI RUNG CHUÔNG VÀNG NĂM 2026
+            </h1>
+            <p class="text-xs sm:text-sm text-red-100 mt-0.5 font-medium">
+              Tìm hiểu Luật Phòng, chống ma túy số 120/2025/QH15 &amp; Nghị định 163/2026/NĐ-CP
+            </p>
+          </div>
+        </div>
+
+        <!-- Quick Stats Badge -->
+        <div class="flex items-center gap-2.5 bg-black/25 backdrop-blur-sm px-4 py-2.5 rounded-2xl border border-white/15 shrink-0">
+          <div class="text-center px-2">
+            <div class="text-lg sm:text-xl font-extrabold text-yellow-400">150</div>
+            <div class="text-[11px] text-red-100 uppercase tracking-wider">Câu hỏi</div>
+          </div>
+          <div class="h-8 w-px bg-white/20"></div>
+          <div class="text-center px-2">
+            <div class="text-lg sm:text-xl font-extrabold text-yellow-400">15s</div>
+            <div class="text-[11px] text-red-100 uppercase tracking-wider">Mỗi câu thi</div>
+          </div>
+          <div class="h-8 w-px bg-white/20"></div>
+          <div class="text-center px-2">
+            <div class="text-lg sm:text-xl font-extrabold text-yellow-400">15/12</div>
+            <div class="text-[11px] text-red-100 uppercase tracking-wider">Ngày thi</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NAVIGATION TABS -->
+      <nav class="mt-5 flex flex-wrap gap-2 border-t border-white/15 pt-4" role="tablist">
+        <button id="tab-btn-study" onclick="switchTab('study')" class="tab-btn flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-yellow-400 text-red-950 shadow-md">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          <span>Ôn tập tất cả (Full 150 câu)</span>
+        </button>
+
+        <button id="tab-btn-quiz" onclick="switchTab('quiz')" class="tab-btn flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-white/10 text-white hover:bg-white/20">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>Thi trắc nghiệm thử (Đảo đáp án)</span>
+        </button>
+
+        <button id="tab-btn-plan" onclick="switchTab('plan')" class="tab-btn flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-white/10 text-white hover:bg-white/20">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          <span>Thông tin Kế hoạch 481</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+
+    <!-- ========================================================= -->
+    <!-- TAB 1: ÔN TẬP TOÀN BỘ (FULL 150 CÂU HỎI)                   -->
+    <!-- ========================================================= -->
+    <section id="view-study" class="space-y-5">
+      <!-- Control Toolbar -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+              <span class="w-2.5 h-6 bg-red-700 rounded-full inline-block"></span>
+              Bộ đề cương ôn tập đầy đủ (150 câu hỏi)
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              Đáp án đúng được <strong class="text-emerald-700">in đậm và tô xanh</strong> giúp cán bộ, chiến sĩ dễ dàng tra cứu, ghi nhớ.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="toggle-highlight-btn" onclick="toggleStudyAnswers()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">
+              <svg id="eye-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+              <span id="toggle-highlight-text">Đang hiện đáp án đúng</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-2 border-t border-slate-100">
+          <div class="sm:col-span-5 relative">
+            <input id="study-search" type="text" oninput="filterStudyQuestions()" placeholder="Tìm theo từ khóa (VD: giám sát điện tử, 24 giờ, cần sa...)" class="w-full pl-9 pr-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-transparent" />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+
+          <div class="sm:col-span-4">
+            <select id="study-topic" onchange="filterStudyQuestions()" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-red-600">
+              <option value="all">Tất cả chuyên đề (Câu 1 – 150)</option>
+              <option value="part1">Phần 1: Kiến thức chung &amp; Kỹ năng phòng tránh (Câu 1 – 60)</option>
+              <option value="part2">Phần 2: Quy định chi tiết Luật PCMT 2025 (Câu 61 – 150)</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-3 flex items-center gap-2">
+            <input id="study-jump" type="number" min="1" max="150" placeholder="Tới câu (1-150)" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-red-600" onkeydown="if(event.key==='Enter') jumpToQuestion()" />
+            <button onclick="jumpToQuestion()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 text-white text-sm font-semibold hover:bg-slate-900 shrink-0">Đi</button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between text-xs text-slate-500">
+          <span id="study-count-label">Hiển thị 150 / 150 câu hỏi</span>
+          <button onclick="resetStudyFilters()" class="text-red-700 font-semibold hover:underline">Xóa bộ lọc</button>
+        </div>
+      </div>
+
+      <!-- List of 150 Questions -->
+      <div id="study-list" class="space-y-4"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 2: THI TRẮC NGHIỆM THỬ (ĐẢO ĐÁP ÁN & BIẾT KẾT QUẢ LUÔN) -->
+    <!-- ========================================================= -->
+    <section id="view-quiz" class="hidden space-y-5">
+
+      <!-- SETUP PANEL -->
+      <div id="quiz-setup" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-8 max-w-3xl mx-auto">
+        <div class="text-center mb-6">
+          <div class="w-14 h-14 rounded-2xl bg-red-50 text-red-700 flex items-center justify-center mx-auto mb-3 border border-red-200">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Thiết lập bài thi trắc nghiệm thử</h2>
+          <p class="text-sm text-slate-500 mt-1">
+            Câu hỏi được bốc ngẫu nhiên từ ngân hàng 150 câu, <strong>tự động đảo thứ tự đáp án A, B, C, D</strong> và <strong>hiển thị kết quả ngay lập tức</strong> khi chọn.
+          </p>
+        </div>
+
+        <!-- Step 1: Select Packet Size -->
+        <div class="mb-6">
+          <label class="block text-sm font-bold text-slate-800 mb-3">1. Chọn gói số lượng câu hỏi:</label>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3" id="packet-options">
+            <button type="button" onclick="selectPacket(10)" data-count="10" class="packet-btn p-3.5 rounded-xl border-2 border-slate-200 hover:border-red-600 text-left transition">
+              <div class="text-lg font-extrabold text-slate-900">10 câu</div>
+              <div class="text-xs text-slate-500">Khởi động nhanh</div>
+            </button>
+            <button type="button" onclick="selectPacket(20)" data-count="20" class="packet-btn p-3.5 rounded-xl border-2 border-slate-200 hover:border-red-600 text-left transition">
+              <div class="text-lg font-extrabold text-slate-900">20 câu</div>
+              <div class="text-xs text-slate-500">Ôn luyện cơ bản</div>
+            </button>
+            <button type="button" onclick="selectPacket(30)" data-count="30" class="packet-btn p-3.5 rounded-xl border-2 border-red-700 bg-red-50/70 text-left transition relative">
+              <span class="absolute top-2 right-2 px-1.5 py-0.5 text-[10px] font-bold bg-red-700 text-white rounded">CHUẨN THI</span>
+              <div class="text-lg font-extrabold text-red-800">30 câu</div>
+              <div class="text-xs text-red-700">2 chặng Rung chuông vàng</div>
+            </button>
+            <button type="button" onclick="selectPacket(40)" data-count="40" class="packet-btn p-3.5 rounded-xl border-2 border-slate-200 hover:border-red-600 text-left transition">
+              <div class="text-lg font-extrabold text-slate-900">40 câu</div>
+              <div class="text-xs text-slate-500">Nâng cao kiến thức</div>
+            </button>
+            <button type="button" onclick="selectPacket(50)" data-count="50" class="packet-btn p-3.5 rounded-xl border-2 border-slate-200 hover:border-red-600 text-left transition">
+              <div class="text-lg font-extrabold text-slate-900">50 câu</div>
+              <div class="text-xs text-slate-500">Chuyên sâu tổng hợp</div>
+            </button>
+            <button type="button" onclick="selectPacket(150)" data-count="150" class="packet-btn p-3.5 rounded-xl border-2 border-slate-200 hover:border-red-600 text-left transition">
+              <div class="text-lg font-extrabold text-slate-900">150 câu</div>
+              <div class="text-xs text-slate-500">Toàn bộ ngân hàng đề</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Topic & Timer Options -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-7">
+          <div>
+            <label class="block text-sm font-bold text-slate-800 mb-2">2. Phạm vi kiến thức:</label>
+            <select id="quiz-scope" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-red-600">
+              <option value="all">Toàn bộ đề cương (Câu 1 – 150)</option>
+              <option value="part1">Kiến thức chung &amp; Kỹ năng (Câu 1 – 60)</option>
+              <option value="part2">Luật PCMT 2025 &amp; Nghị định 163 (Câu 61 – 150)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-bold text-slate-800 mb-2">3. Chế độ thời gian:</label>
+            <select id="quiz-timer-mode" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-red-600">
+              <option value="unlimited">Tự do (Không giới hạn thời gian)</option>
+              <option value="15s">Áp lực thi thật (15 giây / mỗi câu)</option>
+            </select>
+          </div>
+        </div>
+
+        <button onclick="startQuiz()" class="w-full py-3.5 px-6 rounded-xl gold-gradient text-white font-bold text-base shadow-md hover:opacity-95 transition flex items-center justify-center gap-2">
+          <svg class="w-5 h-5 text-yellow-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg>
+          <span>BẮT ĐẦU LÀM BÀI THI THỬ</span>
+        </button>
+      </div>
+
+      <!-- ACTIVE QUIZ INTERFACE -->
+      <div id="quiz-active" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Left/Main Question Card -->
+        <div class="lg:col-span-8 space-y-4">
+          <!-- Top Live Status Bar -->
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span id="quiz-progress-badge" class="px-3 py-1.5 rounded-xl bg-red-800 text-white text-sm font-bold">
+                Câu 1 / 30
+              </span>
+              <div class="text-xs sm:text-sm font-medium text-slate-600">
+                Đúng: <strong id="live-correct" class="text-emerald-600 text-base">0</strong> •
+                Sai: <strong id="live-wrong" class="text-rose-600 text-base">0</strong>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <div id="timer-box" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-300 text-amber-800 font-bold text-sm">
+                <svg class="w-4 h-4 animate-pulse text-red-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span id="timer-display">15s</span>
+              </div>
+              <button onclick="finishQuizEarly()" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold transition">
+                Nộp bài &amp; Tổng kết
+              </button>
+            </div>
+          </div>
+
+          <!-- Question Content Card -->
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-7">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span id="quiz-original-id" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">
+                Mã câu đề cương: #1
+              </span>
+              <span class="text-xs text-slate-400 italic">Đáp án đã được đảo ngẫu nhiên</span>
+            </div>
+
+            <h3 id="quiz-question-text" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed mb-5">
+              Nội dung câu hỏi...
+            </h3>
+
+            <!-- 4 Shuffled Options -->
+            <div id="quiz-options-container" class="space-y-3"></div>
+
+            <!-- Instant Feedback Banner -->
+            <div id="instant-feedback" class="hidden mt-5 p-4 rounded-xl border text-sm font-medium"></div>
+
+            <!-- Bottom Navigation Buttons -->
+            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+              <button id="btn-prev-q" onclick="prevQuestion()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                <span>Câu trước</span>
+              </button>
+
+              <button id="btn-next-q" onclick="nextQuestion()" class="px-5 py-2.5 rounded-xl bg-red-800 text-white font-semibold text-sm hover:bg-red-900 flex items-center gap-1.5 shadow-sm">
+                <span id="btn-next-text">Câu tiếp theo</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Question Palette -->
+        <div class="lg:col-span-4">
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 sticky top-4">
+            <div class="flex items-center justify-between mb-3">
+              <h4 class="font-bold text-sm text-slate-800">Bảng theo dõi câu hỏi</h4>
+              <span id="palette-answered-count" class="text-xs font-semibold text-slate-500">0/30 đã làm</span>
+            </div>
+
+            <div class="flex items-center gap-3 text-[11px] text-slate-500 mb-3 pb-2 border-b border-slate-100">
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-500 inline-block"></span> Đúng</span>
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-rose-500 inline-block"></span> Sai</span>
+              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-slate-200 inline-block"></span> Chưa làm</span>
+            </div>
+
+            <div id="quiz-palette" class="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2 max-h-80 overflow-y-auto pr-1"></div>
+
+            <button onclick="resetToSetup()" class="mt-4 w-full py-2 px-3 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition">
+              ← Chọn gói câu hỏi khác
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESULT SUMMARY SCREEN -->
+      <div id="quiz-result" class="hidden space-y-5">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8 text-center max-w-3xl mx-auto">
+          <div id="result-medal" class="w-16 h-16 rounded-2xl gold-accent text-red-950 flex items-center justify-center mx-auto mb-4 shadow-md">
+            <svg class="w-9 h-9" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L14.8 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.6L12 2Z" /></svg>
+          </div>
+          <h2 class="text-2xl font-extrabold text-slate-900">KẾT QUẢ BÀI THI THỬ</h2>
+          <p id="result-subtitle" class="text-sm text-slate-500 mt-1">Hoàn thành gói 30 câu hỏi trắc nghiệm</p>
+
+          <div class="grid grid-cols-3 gap-3 my-6 max-w-lg mx-auto">
+            <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+              <div id="res-correct" class="text-2xl font-extrabold text-emerald-700">0</div>
+              <div class="text-xs font-semibold text-emerald-800">Câu đúng</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-rose-50 border border-rose-200">
+              <div id="res-wrong" class="text-2xl font-extrabold text-rose-700">0</div>
+              <div class="text-xs font-semibold text-rose-800">Câu sai / Bỏ qua</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200">
+              <div id="res-score" class="text-2xl font-extrabold text-amber-700">0%</div>
+              <div class="text-xs font-semibold text-amber-800">Tỷ lệ đạt</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button onclick="startQuiz()" class="px-5 py-2.5 rounded-xl gold-gradient text-white font-bold text-sm shadow hover:opacity-95 transition">
+              Làm đề mới (Đảo ngẫu nhiên)
+            </button>
+            <button id="btn-retry-wrong" onclick="retryWrongQuestions()" class="hidden px-5 py-2.5 rounded-xl bg-amber-500 text-red-950 font-bold text-sm shadow hover:bg-amber-400 transition">
+              Ôn lại các câu làm sai
+            </button>
+            <button onclick="resetToSetup()" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-50 transition">
+              Đổi gói câu hỏi
+            </button>
+          </div>
+        </div>
+
+        <!-- Detailed Review of Wrong Questions -->
+        <div id="wrong-review-section" class="hidden max-w-3xl mx-auto space-y-3">
+          <h3 class="text-base font-bold text-slate-800 px-1">Chi tiết các câu trả lời chưa đúng để rút kinh nghiệm:</h3>
+          <div id="wrong-review-list" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 3: THÔNG TIN KẾ HOẠCH HỘI THI (KH 481/KH-CAT-PX03)    -->
+    <!-- ========================================================= -->
+    <section id="view-plan" class="hidden space-y-5">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-7">
+        <div class="border-b border-slate-100 pb-4 mb-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-red-700">Kế hoạch số 481/KH-CAT-PX03 ngày 03/12/2026</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">
+            Thể lệ &amp; Thông tin Hội thi Rung chuông vàng năm 2026
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="text-xs font-bold text-red-700 uppercase mb-1">Thời gian &amp; Địa điểm</div>
+            <ul class="text-sm text-slate-700 space-y-1.5">
+              <li>• <strong>Thời gian:</strong> 19h30, ngày 15/12/2026 (1/2 ngày).</li>
+              <li>• <strong>Địa điểm:</strong> Hội trường số 2 Công an tỉnh Sơn La (Số 678 Lê Duẩn, phường Chiềng Sinh, tỉnh Sơn La).</li>
+              <li>• <strong>Thí sinh:</strong> 100 cán bộ, chiến sĩ thuộc các phòng chức năng và Công an xã, phường.</li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+            <div class="text-xs font-bold text-red-700 uppercase mb-1">Phạm vi kiến thức trọng tâm</div>
+            <ul class="text-sm text-slate-700 space-y-1.5">
+              <li>• <strong>Luật Phòng, chống ma túy số 120/2025/QH15</strong> (có hiệu lực từ 01/7/2026).</li>
+              <li>• <strong>Nghị định số 163/2026/NĐ-CP</strong> quy định chi tiết và hướng dẫn thi hành một số điều của Luật PCMT.</li>
+              <li>• Bộ đề cương 150 câu hỏi kèm câu hỏi mở rộng của Ban Tổ chức.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="space-y-4 text-sm text-slate-700 leading-relaxed">
+          <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+            <h3 class="font-bold text-amber-950 text-base mb-2">Hình thức thi đấu trên sàn</h3>
+            <ul class="space-y-1.5 list-disc pl-5">
+              <li>100 thí sinh ngồi trên sàn thi đấu theo đúng số báo danh. Mỗi câu hỏi có <strong>15 giây</strong> suy nghĩ và viết đáp án lên bảng.</li>
+              <li>Trả lời đúng tiếp tục ở lại sàn; trả lời sai bị loại và rời sàn thi đấu.</li>
+              <li><strong>Cấu trúc 30 câu hỏi chia làm 2 Chặng</strong> (mỗi chặng 15 câu). Hết Chặng 1, đại biểu và khán giả tham gia trò chơi vận động để <strong>cứu trợ</strong> thí sinh bị loại trở lại sàn bước vào Chặng 2.</li>
+              <li>Thí sinh còn lại duy nhất được dùng 01 lần quyền trợ giúp <strong>"Phao cứu trợ"</strong> (máy bay giấy từ khán giả).</li>
+              <li>Thí sinh trả lời được câu hỏi cuối cùng giành giải <strong>"Rung Chuông vàng"</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-red-50/60 border border-red-200">
+            <h3 class="font-bold text-red-950 text-base mb-2">Cơ cấu giải thưởng</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+              <div class="bg-white p-3 rounded-xl border border-red-100 shadow-xs">
+                <div class="text-lg font-extrabold text-red-700">01</div>
+                <div class="text-xs font-semibold text-slate-600">Giải Nhất</div>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-red-100 shadow-xs">
+                <div class="text-lg font-extrabold text-red-700">02</div>
+                <div class="text-xs font-semibold text-slate-600">Giải Nhì</div>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-red-100 shadow-xs">
+                <div class="text-lg font-extrabold text-red-700">03</div>
+                <div class="text-xs font-semibold text-slate-600">Giải Ba</div>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-red-100 shadow-xs">
+                <div class="text-lg font-extrabold text-red-700">05</div>
+                <div class="text-xs font-semibold text-slate-600">Giải Khuyến khích</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 text-xs py-5 mt-10 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <div>Hệ thống ôn luyện trực tuyến Hội thi Rung chuông vàng — Công an tỉnh Sơn La (2026)</div>
+      <div>Dữ liệu chuẩn xác 150 câu theo Bộ đề cương Ban Tổ chức</div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT: TOÀN BỘ DỮ LIỆU 150 CÂU HỎI & LOGIC ỨNG DỤNG  -->
+  <!-- ========================================================= -->
+  <script>
+    /**
+     * Ngân hàng đầy đủ 150 câu hỏi từ file BO DE CUONG CAU HOI.docx
+     * Đáp án đúng khớp 100% với bảng đáp án 1-150
+     */
+    const QUESTION_BANK = [
+      { id: 1, q: "Theo Luật Phòng, chống ma túy năm 2025, chất ma túy được hiểu là gì?", options: { A: "Chất gây nghiện, chất hướng thần được quy định trong danh mục do Chính phủ ban hành", B: "Mọi loại thuốc có tác dụng an thần", C: "Mọi hóa chất có mùi đặc trưng", D: "Chỉ các chất có nguồn gốc từ cây thuốc phiện" }, ans: "A" },
+      { id: 2, q: "Cơ quan nào ban hành Luật Phòng, chống ma túy số 120/2025/QH15?", options: { A: "Chính phủ", B: "Quốc hội", C: "Bộ Công an", D: "Chủ tịch nước" }, ans: "B" },
+      { id: 3, q: "Luật Phòng, chống ma túy số 120/2025/QH15 có hiệu lực từ ngày nào?", options: { A: "01/01/2026", B: "01/7/2026", C: "01/01/2027", D: "10/12/2025" }, ans: "B" },
+      { id: 4, q: "Phòng, chống ma túy bao gồm nội dung nào sau đây?", options: { A: "Chỉ tuyên truyền về tác hại ma túy", B: "Chỉ xử lý người mua bán ma túy", C: "Phòng ngừa, ngăn chặn, đấu tranh chống tội phạm và tệ nạn ma túy; kiểm soát hoạt động hợp pháp liên quan đến ma túy", D: "Chỉ quản lý người nghiện ma túy" }, ans: "C" },
+      { id: 5, q: "Theo Luật Phòng, chống ma túy năm 2025, cây nào sau đây có chứa chất ma túy?", options: { A: "Cây thuốc phiện", B: "Cây lúa", C: "Cây ngô", D: "Cây chè" }, ans: "A" },
+      { id: 6, q: "Nhóm cây nào sau đây đều là cây có chứa chất ma túy được nêu trong Luật?", options: { A: "Cây thuốc phiện, cây coca, cây cần sa", B: "Cây thuốc phiện, cây cà phê, cây chè", C: "Cây cần sa, cây thuốc lá, cây cao su", D: "Cây coca, cây lúa, cây ngô" }, ans: "A" },
+      { id: 7, q: "Hành vi nào sau đây bị nghiêm cấm?", options: { A: "Tuyên truyền tác hại của ma túy", B: "Tham gia hoạt động phòng, chống ma túy", C: "Sử dụng trái phép chất ma túy", D: "Giúp đỡ người sau cai nghiện hòa nhập cộng đồng" }, ans: "C" },
+      { id: 8, q: "Khi được người khác mời dùng thử một loại đồ uống không rõ nguồn gốc, em nên làm gì?", options: { A: "Uống một ngụm để kiểm tra", B: "Từ chối, không sử dụng và báo người lớn đáng tin cậy khi thấy có dấu hiệu bất thường", C: "Mang về cho bạn dùng thử", D: "Chỉ uống nếu bao bì đẹp" }, ans: "B" },
+      { id: 9, q: "Nguyên tắc an toàn quan trọng khi được cho, tặng bánh kẹo hoặc đồ uống không rõ nguồn gốc là gì?", options: { A: "Không nhận hoặc không sử dụng khi không rõ nguồn gốc, thành phần", B: "Dùng thử nếu người cho là bạn thân", C: "Chỉ cần ngửi mùi trước khi ăn", D: "Chia cho nhiều người cùng thử" }, ans: "A" },
+      { id: 10, q: "Ma túy có thể gây ảnh hưởng trực tiếp đến những mặt nào của người sử dụng?", options: { A: "Chỉ ngoại hình", B: "Chỉ kinh tế", C: "Sức khỏe thể chất, tinh thần và hành vi", D: "Chỉ kết quả học tập" }, ans: "C" },
+      { id: 11, q: "Một nguyên nhân chủ quan có thể khiến học sinh bị lôi kéo sử dụng ma túy là gì?", options: { A: "Thiếu sân chơi ở địa phương", B: "Tò mò, muốn thử cảm giác lạ hoặc muốn thể hiện bản thân", C: "Nhà trường tổ chức tuyên truyền", D: "Gia đình quan tâm, giáo dục" }, ans: "B" },
+      { id: 12, q: "Một nguyên nhân khách quan làm tăng nguy cơ học sinh bị lôi kéo vào ma túy là gì?", options: { A: "Có lối sống lành mạnh", B: "Biết từ chối lời rủ rê", C: "Gia đình thiếu quan tâm, buông lỏng quản lý", D: "Tham gia hoạt động thể thao" }, ans: "C" },
+      { id: 13, q: "Cách ứng xử phù hợp khi bạn bè rủ rê sử dụng chất không rõ nguồn gốc là gì?", options: { A: "Từ chối dứt khoát và rời khỏi tình huống không an toàn", B: "Đồng ý để giữ tình bạn", C: "Thử một lần rồi quyết định", D: "Nhận nhưng không nói với ai" }, ans: "A" },
+      { id: 14, q: "Nếu phát hiện dấu hiệu mua bán ma túy, học sinh nên làm gì?", options: { A: "Tự theo dõi và đối đầu với người bán", B: "Đăng thông tin, hình ảnh lên mạng để cảnh cáo", C: "Báo ngay cho người lớn, nhà trường hoặc cơ quan Công an", D: "Tự mua để thu thập chứng cứ" }, ans: "C" },
+      { id: 15, q: "Khi nghi ngờ một gói bột hoặc viên kẹo có chứa ma túy, việc nào sau đây là an toàn nhất?", options: { A: "Nếm thử để nhận biết", B: "Không chạm, không sử dụng; báo người có trách nhiệm hoặc cơ quan Công an", C: "Đốt thử để xem khói", D: "Tự cất giữ làm bằng chứng" }, ans: "B" },
+      { id: 16, q: "Ma túy 'núp bóng' thực phẩm, đồ uống nguy hiểm vì lý do nào?", options: { A: "Luôn có màu sắc tối", B: "Có thể được ngụy trang giống sản phẩm thông thường, khiến người trẻ chủ quan", C: "Chỉ được bán tại hiệu thuốc", D: "Không gây tác động nếu dùng lần đầu" }, ans: "B" },
+      { id: 17, q: "Thuốc lá điện tử thường tạo khí dung bằng cách nào?", options: { A: "Đốt cháy giấy cuốn", B: "Làm nóng dung dịch bằng bộ phận gia nhiệt", C: "Nén không khí trong bình", D: "Hòa tan dung dịch vào nước" }, ans: "B" },
+      { id: 18, q: "Chất gây nghiện thường có trong nhiều sản phẩm thuốc lá điện tử là gì?", options: { A: "Vitamin C", B: "Nicotine", C: "Canxi", D: "Glucose" }, ans: "B" },
+      { id: 19, q: "Việc sử dụng thuốc lá điện tử có thể gây nguy cơ nào?", options: { A: "Không có nguy cơ nếu có hương liệu", B: "Lệ thuộc nicotine và ảnh hưởng xấu đến sức khỏe", C: "Tăng cường trí nhớ lâu dài", D: "Giúp phổi hoạt động tốt hơn" }, ans: "B" },
+      { id: 20, q: "Thông điệp phù hợp nhất để phòng ngừa ma túy trong học đường là gì?", options: { A: "Thử một lần không sao", B: "Chỉ cần tránh người nghiện", C: "Nói không với ma túy, chủ động tìm kiếm sự giúp đỡ khi gặp nguy cơ", D: "Tự tìm hiểu cách sử dụng an toàn" }, ans: "C" },
+      { id: 21, q: "Heroin thường được xếp vào nhóm chất nào?", options: { A: "Chất dạng thuốc phiện, có tác dụng ức chế thần kinh trung ương", B: "Chất kích thích thần kinh trung ương", C: "Chất bổ sung dinh dưỡng", D: "Chất gây ảo giác tự nhiên không gây lệ thuộc" }, ans: "A" },
+      { id: 22, q: "Methamphetamine, thường được gọi là ma túy đá, thuộc nhóm nào?", options: { A: "Chất ức chế thần kinh trung ương", B: "Chất kích thích thần kinh trung ương", C: "Thuốc kháng sinh", D: "Thuốc giảm đau thông thường" }, ans: "B" },
+      { id: 23, q: "LSD thường được biết đến với tên gọi nào trong một số tài liệu tuyên truyền?", options: { A: "Tem giấy", B: "Cỏ Mỹ", C: "Keo chó", D: "Thuốc phiện" }, ans: "A" },
+      { id: 24, q: "Ketamine thường được gọi tắt bằng tên nào?", options: { A: "Ke", B: "Kẹo", C: "Cỏ", D: "Đá" }, ans: "A" },
+      { id: 25, q: "Thuốc lắc (Ecstasy/MDMA) thường được ngụy trang dưới dạng nào?", options: { A: "Viên nén nhiều màu sắc, hình dạng khác nhau", B: "Rau củ tươi", C: "Nước khoáng đóng chai", D: "Thuốc bổ vitamin có nhãn chuẩn" }, ans: "A" },
+      { id: 26, q: "Cỏ Mỹ thường là gì?", options: { A: "Thảo mộc khô được tẩm các chất hướng thần tổng hợp", B: "Một loại rau thơm thông thường", C: "Cần sa tự nhiên trồng hợp pháp", D: "Thuốc lá không chứa chất tác động thần kinh" }, ans: "A" },
+      { id: 27, q: "Cây anh túc là nguyên liệu tự nhiên liên quan đến việc sản xuất chất nào?", options: { A: "Thuốc phiện", B: "Nicotine", C: "Caffeine", D: "Vitamin" }, ans: "A" },
+      { id: 28, q: "Cần sa còn có tên gọi dân gian nào sau đây?", options: { A: "Tài mà, bồ đà, gai dầu", B: "Anh túc, phù dung", C: "Coca, khát", D: "Cà độc dược, lá ngón" }, ans: "A" },
+      { id: 29, q: "Dấu hiệu nào có thể xuất hiện ở người vừa sử dụng cần sa?", options: { A: "Mắt đỏ, miệng khô, thay đổi cảm nhận hoặc khả năng phán đoán", B: "Thị lực tăng rõ rệt", C: "Trí nhớ được cải thiện bền vững", D: "Không có bất kỳ thay đổi nào" }, ans: "A" },
+      { id: 30, q: "Sử dụng methamphetamine có thể dẫn đến hậu quả nào?", options: { A: "Ảo giác, hoang tưởng, rối loạn tâm thần và mất kiểm soát hành vi", B: "Tăng trí nhớ lâu dài", C: "Cải thiện giấc ngủ", D: "Tăng khả năng tự kiểm soát" }, ans: "A" },
+      { id: 31, q: "Lạm dụng khí N₂O (bóng cười) có thể gây hậu quả nào?", options: { A: "Tổn thương thần kinh, rối loạn cảm giác và vận động", B: "Tăng cường trí nhớ", C: "Phục hồi tủy sống", D: "Không ảnh hưởng nếu sử dụng nhiều lần" }, ans: "A" },
+      { id: 32, q: "Nguy cơ lây nhiễm HIV khi tiêm chích ma túy tăng lên chủ yếu do đâu?", options: { A: "Dùng chung bơm kim tiêm hoặc dụng cụ tiêm không bảo đảm vô khuẩn", B: "HIV tự phát sinh trong chất ma túy", C: "Ma túy biến thành virus", D: "Chỉ do dùng nước uống chung" }, ans: "A" },
+      { id: 33, q: "Biểu hiện nào có thể gặp khi người lệ thuộc heroin xuất hiện hội chứng cai?", options: { A: "Ngáp, chảy nước mắt, nước mũi, đau nhức cơ thể, bồn chồn", B: "Tăng sức bền thể thao", C: "Ngủ ngon và ăn ngon hơn bình thường", D: "Không có biểu hiện thể chất" }, ans: "A" },
+      { id: 34, q: "Việc quan sát màu sắc, mùi hoặc hình dạng của một chất có đủ để kết luận đó là ma túy không?", options: { A: "Có, luôn luôn chính xác", B: "Không; cần cơ quan chuyên môn kiểm tra, giám định", C: "Có, nếu chất đó màu trắng", D: "Có, nếu chất đó được đựng trong túi nilon" }, ans: "B" },
+      { id: 35, q: "Dụng cụ hoặc vật dụng nghi liên quan đến sử dụng ma túy có ý nghĩa gì khi phát hiện?", options: { A: "Là dấu hiệu cần lưu ý, nhưng không tự nó đủ để kết luận một người phạm tội", B: "Chắc chắn chứng minh người sở hữu buôn bán ma túy", C: "Không bao giờ liên quan đến ma túy", D: "Là căn cứ kết luận tình trạng nghiện" }, ans: "A" },
+      { id: 36, q: "Tác hại của ma túy đối với hệ tim mạch có thể bao gồm nội dung nào?", options: { A: "Rối loạn nhịp tim, tăng huyết áp và nguy cơ biến cố tim mạch", B: "Ổn định nhịp tim trong mọi trường hợp", C: "Ngăn ngừa đột quỵ", D: "Không ảnh hưởng đến tim mạch" }, ans: "A" },
+      { id: 37, q: "Ma túy có thể ảnh hưởng đến khả năng học tập như thế nào?", options: { A: "Làm suy giảm chú ý, trí nhớ và khả năng tiếp thu", B: "Luôn giúp học nhanh hơn", C: "Chỉ ảnh hưởng đến thể lực, không ảnh hưởng nhận thức", D: "Không ảnh hưởng nếu học sinh còn trẻ" }, ans: "A" },
+      { id: 38, q: "Ma túy có thể gây tác động nào đối với gia đình người sử dụng?", options: { A: "Gây tổn thất kinh tế, mâu thuẫn và suy giảm hạnh phúc gia đình", B: "Luôn làm gia đình gắn kết hơn", C: "Không ảnh hưởng đến người thân", D: "Giúp tăng thu nhập" }, ans: "A" },
+      { id: 39, q: "Một hậu quả xã hội của tệ nạn ma túy là gì?", options: { A: "Làm phát sinh nguy cơ tội phạm, mất an ninh, trật tự", B: "Tự động làm giảm tội phạm", C: "Không ảnh hưởng cộng đồng", D: "Chỉ gây thiệt hại cho người bán" }, ans: "A" },
+      { id: 40, q: "Vì sao không nên tự ý sử dụng thuốc không được kê đơn hoặc chất không rõ thành phần?", options: { A: "Có thể chứa chất gây nghiện, chất hướng thần hoặc thành phần nguy hại", B: "Vì mọi loại thuốc đều là ma túy", C: "Vì thuốc không kê đơn luôn gây nghiện", D: "Chỉ vì thuốc có giá cao" }, ans: "A" },
+      { id: 41, q: "Khi một người có biểu hiện bất thường nghi do sử dụng chất kích thích, cách xử lý phù hợp là gì?", options: { A: "Giữ khoảng cách an toàn, tìm trợ giúp y tế và báo cơ quan chức năng khi cần", B: "Kích động hoặc tranh cãi với họ", C: "Tự ý cho uống thuốc bất kỳ", D: "Để người đó tự điều khiển phương tiện" }, ans: "A" },
+      { id: 42, q: "Dấu hiệu như mất ngủ kéo dài, kích động, hoang tưởng có thể liên quan đến điều gì?", options: { A: "Tác động của một số chất kích thích hoặc rối loạn sức khỏe khác; cần đánh giá chuyên môn", B: "Chắc chắn người đó sử dụng ma túy đá", C: "Chắc chắn người đó phạm tội mua bán ma túy", D: "Không thể liên quan đến sức khỏe" }, ans: "A" },
+      { id: 43, q: "Tại sao không nên kết luận một người nghiện ma túy chỉ dựa vào ngoại hình hoặc lời đồn?", options: { A: "Vì tình trạng nghiện phải được xác định theo quy định và chuyên môn y tế", B: "Vì ngoại hình luôn phản ánh chính xác tình trạng sức khỏe", C: "Vì người nghiện không có biểu hiện nào", D: "Vì chỉ gia đình mới có quyền kết luận" }, ans: "A" },
+      { id: 44, q: "Sử dụng ma túy tổng hợp có thể gây nguy cơ nào ngay cả khi mới sử dụng?", options: { A: "Ngộ độc cấp, rối loạn tâm thần hoặc biến cố sức khỏe nghiêm trọng", B: "Miễn dịch với bệnh tật", C: "Tăng cường khả năng phán đoán", D: "Không có nguy cơ nếu chỉ dùng một lần" }, ans: "A" },
+      { id: 45, q: "Khi thấy bạn có dấu hiệu bị lôi kéo sử dụng ma túy, em nên làm gì?", options: { A: "Khuyên bạn từ chối và cùng tìm sự hỗ trợ từ gia đình, nhà trường hoặc cơ quan chức năng", B: "Giữ bí mật trong mọi trường hợp", C: "Thử cùng bạn để can ngăn", D: "Đăng thông tin riêng tư của bạn lên mạng" }, ans: "A" },
+      { id: 46, q: "Một người lạ nhờ em cầm hộ gói hàng không rõ bên trong và hứa trả tiền. Em nên làm gì?", options: { A: "Từ chối, không nhận vận chuyển và báo người lớn hoặc cơ quan chức năng nếu thấy đáng ngờ", B: "Nhận vì chỉ cầm hộ", C: "Mở ra nếm thử", D: "Nhờ bạn khác cầm thay" }, ans: "A" },
+      { id: 47, q: "Em phát hiện tài khoản mạng xã hội rao bán chất nghi là ma túy. Cách xử lý phù hợp là gì?", options: { A: "Lưu lại thông tin cần thiết an toàn và báo cơ quan Công an; không tương tác mua bán", B: "Đặt mua để kiểm tra", C: "Chia sẻ công khai để câu tương tác", D: "Tự hẹn gặp người bán" }, ans: "A" },
+      { id: 48, q: "Nếu bị người khác ép sử dụng ma túy, em cần ưu tiên việc gì?", options: { A: "Tìm cách rời khỏi nơi nguy hiểm, tìm người hỗ trợ và báo cơ quan chức năng", B: "Im lặng chấp nhận", C: "Thỏa thuận sử dụng một lần", D: "Tự giải quyết bằng bạo lực" }, ans: "A" },
+      { id: 49, q: "Vai trò của gia đình trong phòng, chống ma túy là gì?", options: { A: "Tuyên truyền, giáo dục, quản lý, hỗ trợ thành viên và phối hợp cơ quan chức năng", B: "Che giấu mọi hành vi vi phạm", C: "Tự ý điều trị bằng thuốc không rõ nguồn gốc", D: "Phó mặc hoàn toàn cho nhà trường" }, ans: "A" },
+      { id: 50, q: "Nhà trường cần thực hiện trách nhiệm nào trong phòng, chống ma túy?", options: { A: "Giáo dục pháp luật, phối hợp gia đình và cơ quan liên quan để quản lý, bảo vệ học sinh", B: "Chỉ xử lý khi học sinh đã phạm tội", C: "Không cần tuyên truyền nếu chưa có vụ việc", D: "Tự kết luận học sinh nghiện ma túy" }, ans: "A" },
+      { id: 51, q: "Khi phát hiện bạn có nguy cơ sử dụng ma túy, thái độ phù hợp là gì?", options: { A: "Quan tâm, động viên, khuyên bạn tìm trợ giúp; không kỳ thị hoặc lan truyền thông tin", B: "Bêu tên bạn trước lớp", C: "Cắt đứt mọi liên hệ và chế giễu", D: "Che giấu để tránh ảnh hưởng thành tích" }, ans: "A" },
+      { id: 52, q: "Một học sinh nhặt được gói bột nghi là ma túy trong sân trường. Hành động đúng là gì?", options: { A: "Không tự ý mở hoặc di chuyển; báo ngay giáo viên, bảo vệ hoặc Công an", B: "Mang về nhà cất giữ", C: "Chia nhỏ cho các bạn xem", D: "Đổ xuống cống" }, ans: "A" },
+      { id: 53, q: "Người dân có thể tham gia phòng, chống ma túy bằng cách nào?", options: { A: "Cung cấp kịp thời thông tin về tội phạm, tệ nạn ma túy cho cơ quan có thẩm quyền", B: "Tự tổ chức bắt giữ, thẩm vấn nghi phạm", C: "Mua thử chất nghi ma túy để xác minh", D: "Đăng danh tính người bị nghi ngờ lên mạng" }, ans: "A" },
+      { id: 54, q: "Vì sao cần tránh kỳ thị người đang cai nghiện hoặc sau cai nghiện?", options: { A: "Sự hỗ trợ và hòa nhập cộng đồng góp phần phòng ngừa tái nghiện", B: "Vì mọi hành vi vi phạm đều được miễn trách nhiệm", C: "Vì không cần quản lý sau cai", D: "Vì gia đình không có trách nhiệm" }, ans: "A" },
+      { id: 55, q: "Khi bạn mời hút thuốc lá điện tử, em nên phản ứng thế nào?", options: { A: "Từ chối và giải thích không sử dụng sản phẩm gây nguy cơ cho sức khỏe", B: "Thử nếu có hương trái cây", C: "Chỉ hút một hơi", D: "Nhận thiết bị để dùng sau" }, ans: "A" },
+      { id: 56, q: "Tác dụng của kỹ năng từ chối trước lời rủ rê là gì?", options: { A: "Giúp bảo vệ bản thân trước nguy cơ bị lôi kéo vào hành vi nguy hiểm", B: "Giúp nhận biết chính xác thành phần hóa học", C: "Thay thế hoàn toàn trách nhiệm của cơ quan chức năng", D: "Cho phép sử dụng chất nếu đã từ chối một lần" }, ans: "A" },
+      { id: 57, q: "Khi một người có biểu hiện ngộ độc hoặc bất tỉnh nghi liên quan đến chất lạ, cần làm gì?", options: { A: "Gọi cấp cứu hoặc đưa đến cơ sở y tế an toàn, không tự ý cho uống thuốc", B: "Để người đó ngủ cho tỉnh", C: "Cho uống nước chanh và chờ", D: "Ép người đó vận động" }, ans: "A" },
+      { id: 58, q: "Vì sao không nên tự ý đăng hình ảnh, danh tính người bị nghi sử dụng ma túy lên mạng?", options: { A: "Có thể xâm phạm quyền riêng tư, gây kỳ thị và lan truyền thông tin chưa được xác minh", B: "Vì mạng xã hội không cho đăng ảnh", C: "Vì mọi thông tin đều phải giữ bí mật tuyệt đối", D: "Vì người đăng sẽ tự động bị xử lý hình sự" }, ans: "A" },
+      { id: 59, q: "Một biện pháp thiết thực để giảm nguy cơ bị lôi kéo vào ma túy là gì?", options: { A: "Xây dựng lối sống lành mạnh, chọn bạn tốt, tham gia hoạt động tích cực", B: "Thường xuyên đến nơi có nguy cơ cao", C: "Giữ bí mật mọi mối quan hệ đáng ngờ", D: "Thử chất mới để biết cách nhận diện" }, ans: "A" },
+      { id: 60, q: "Khi nghi ngờ sản phẩm thực phẩm có chứa chất ma túy, người tiêu dùng nên làm gì?", options: { A: "Ngừng sử dụng, giữ thông tin bao bì nếu an toàn và báo cơ quan chức năng", B: "Dùng thử liều nhỏ", C: "Cho người khác dùng để kiểm chứng", D: "Tự kết luận thành phần bằng mùi vị" }, ans: "A" },
+      { id: 61, q: "Luật Phòng, chống ma túy năm 2025 quy định phạm vi điều chỉnh gồm nội dung nào?", options: { A: "Phòng, chống ma túy; quản lý người sử dụng trái phép chất ma túy; cai nghiện; trách nhiệm các chủ thể; quản lý nhà nước và hợp tác quốc tế", B: "Chỉ xử lý hình sự tội phạm ma túy", C: "Chỉ quản lý cơ sở cai nghiện", D: "Chỉ kiểm soát xuất nhập khẩu chất ma túy" }, ans: "A" },
+      { id: 62, q: "Theo Luật năm 2025, 'người sử dụng trái phép chất ma túy' được xác định trên cơ sở nào?", options: { A: "Có hành vi sử dụng không được phép và xét nghiệm chất ma túy trong cơ thể dương tính", B: "Có biểu hiện mệt mỏi", C: "Bị người khác tố cáo", D: "Có quan hệ với người nghiện" }, ans: "A" },
+      { id: 63, q: "Theo Luật năm 2025, người nghiện ma túy là người như thế nào?", options: { A: "Sử dụng chất ma túy, thuốc gây nghiện hoặc thuốc hướng thần và bị lệ thuộc vào các chất này", B: "Từng tiếp xúc với người sử dụng ma túy", C: "Có kết quả học tập giảm sút", D: "Có một lần xét nghiệm âm tính" }, ans: "A" },
+      { id: 64, q: "Theo Luật năm 2025, cai nghiện ma túy là quá trình có nội dung nào?", options: { A: "Hỗ trợ y tế, tâm lý, xã hội; phục hồi thể chất, tinh thần, nhận thức và thay đổi hành vi", B: "Chỉ cách ly người nghiện khỏi gia đình", C: "Chỉ điều trị bằng thuốc", D: "Chỉ tổ chức lao động" }, ans: "A" },
+      { id: 65, q: "Luật Phòng, chống ma túy năm 2025 có bao nhiêu chương và bao nhiêu điều?", options: { A: "08 chương, 56 điều", B: "08 chương, 55 điều", C: "09 chương, 56 điều", D: "09 chương, 60 điều" }, ans: "A" },
+      { id: 66, q: "Theo Luật năm 2025, hoạt động hợp pháp liên quan đến ma túy là hoạt động như thế nào?", options: { A: "Được cơ quan quản lý nhà nước có thẩm quyền cho phép", B: "Được doanh nghiệp tự công bố", C: "Được người dân đồng ý", D: "Không cần cơ quan nào quản lý" }, ans: "A" },
+      { id: 67, q: "Theo Luật năm 2025, việc trồng cây có chứa chất ma túy thuộc trường hợp nào?", options: { A: "Là hành vi bị nghiêm cấm theo quy định của pháp luật.", B: "Được tự do trồng trong vườn nhà", C: "Chỉ bị cấm tại đô thị", D: "Được phép nếu không bán" }, ans: "A" },
+      { id: 68, q: "Hành vi nào sau đây được Luật năm 2025 xác định là bị nghiêm cấm?", options: { A: "Cưỡng bức, lôi kéo người khác sử dụng trái phép chất ma túy", B: "Tuyên truyền phòng, chống ma túy", C: "Hỗ trợ người sau cai nghiện", D: "Cung cấp thông tin cho cơ quan Công an" }, ans: "A" },
+      { id: 69, q: "Theo Luật năm 2025, kỳ thị người sử dụng trái phép chất ma túy, người cai nghiện hoặc người sau cai nghiện có bị nghiêm cấm không?", options: { A: "Có", B: "Không", C: "Chỉ cấm trong cơ sở giáo dục", D: "Chỉ cấm khi có khiếu nại" }, ans: "A" },
+      { id: 70, q: "Theo Luật năm 2025, trách nhiệm cơ bản của cá nhân, gia đình và cộng đồng là gì?", options: { A: "Tuyên truyền, giáo dục; quản lý, ngăn chặn vi phạm; phối hợp cơ quan chức năng và hỗ trợ cai nghiện, hòa nhập", B: "Chỉ báo cáo khi có yêu cầu bằng văn bản", C: "Tự điều tra và xử lý người nghiện", D: "Không có trách nhiệm nếu không làm trong cơ quan nhà nước" }, ans: "A" },
+      { id: 71, q: "Cơ sở giáo dục có trách nhiệm nào theo Luật Phòng, chống ma túy năm 2025?", options: { A: "Tổ chức giáo dục, phổ biến pháp luật; phối hợp gia đình, cơ quan và chính quyền; phối hợp xét nghiệm khi cần thiết", B: "Tự ra quyết định đưa học sinh đi cai nghiện bắt buộc", C: "Tự kết luận tình trạng nghiện", D: "Chỉ tuyên truyền khi có vụ việc" }, ans: "A" },
+      { id: 72, q: "Cơ quan báo chí, truyền thông có trách nhiệm gì theo Luật năm 2025?", options: { A: "Phối hợp tuyên truyền chủ trương, chính sách, pháp luật về phòng, chống ma túy", B: "Tổ chức xét nghiệm ma túy", C: "Ra quyết định quản lý người sử dụng trái phép chất ma túy", D: "Cấp giấy phép cơ sở cai nghiện" }, ans: "A" },
+      { id: 73, q: "Theo Luật năm 2025, giám sát điện tử được áp dụng đối với nhóm nào?", options: { A: "Người cai nghiện tự nguyện tại gia đình, cộng đồng; người điều trị nghiện bằng thuốc thay thế; người bị quản lý sau cai nghiện", B: "Tất cả học sinh", C: "Mọi người dân tại địa bàn phức tạp", D: "Chỉ người bị bắt quả tang mua bán ma túy" }, ans: "A" },
+      { id: 74, q: "Theo Luật năm 2025, ai có thẩm quyền áp dụng biện pháp giám sát điện tử?", options: { A: "Trưởng Công an cấp xã", B: "Chủ tịch UBND cấp tỉnh", C: "Hiệu trưởng nhà trường", D: "Viện trưởng Viện kiểm sát" }, ans: "A" },
+      { id: 75, q: "Theo Luật năm 2025, xét nghiệm chất ma túy trong cơ thể được thực hiện với trường hợp nào?", options: { A: "Người bị phát hiện hoặc có căn cứ cho rằng sử dụng trái phép; người đang trong thời hạn quản lý, cai nghiện, điều trị thay thế hoặc quản lý sau cai", B: "Chỉ người tự nguyện đăng ký", C: "Chỉ người bị kết án", D: "Chỉ người dưới 18 tuổi" }, ans: "A" },
+      { id: 76, q: "Theo Luật năm 2025, kinh phí xét nghiệm chất ma túy trong cơ thể đối với các trường hợp luật định do ai bảo đảm?", options: { A: "Nhà nước", B: "Gia đình trong mọi trường hợp", C: "Nhà trường", D: "Người làm xét nghiệm" }, ans: "A" },
+      { id: 77, q: "Theo Luật năm 2025, quản lý người sử dụng trái phép chất ma túy là biện pháp gì?", options: { A: "Biện pháp phòng ngừa, không phải biện pháp xử lý hành chính", B: "Hình phạt bổ sung", C: "Biện pháp cưỡng chế hình sự", D: "Biện pháp thay thế án tù" }, ans: "A" },
+      { id: 78, q: "Thời hạn quản lý người sử dụng trái phép chất ma túy theo Luật năm 2025 là bao lâu?", options: { A: "06 tháng", B: "01 năm", C: "18 tháng", D: "02 năm" }, ans: "B" },
+      { id: 79, q: "Theo Luật năm 2025, cơ quan nào thực hiện quản lý, giáo dục người sử dụng trái phép chất ma túy tại địa phương?", options: { A: "Ủy ban nhân dân cấp xã", B: "Tòa án nhân dân khu vực", C: "Trường học", D: "Cơ quan báo chí" }, ans: "A" },
+      { id: 80, q: "Theo Luật năm 2025, Trưởng Công an cấp xã ra quyết định và tổ chức quản lý người sử dụng trái phép chất ma túy trong thời hạn nào kể từ khi nhận kết quả xét nghiệm dương tính?", options: { A: "12 giờ", B: "24 giờ", C: "03 ngày", D: "07 ngày" }, ans: "B" },
+      { id: 81, q: "Trong thời gian quản lý, người sử dụng trái phép chất ma túy có trách nhiệm nào?", options: { A: "Cung cấp thông tin trung thực, có mặt theo yêu cầu và chấp hành quy định pháp luật", B: "Được quyền từ chối mọi yêu cầu của Công an cấp xã", C: "Không cần thông báo khi thay đổi nơi cư trú", D: "Tự quyết định thời hạn quản lý" }, ans: "A" },
+      { id: 82, q: "Khi thay đổi nơi cư trú trong thời gian quản lý, người sử dụng trái phép chất ma túy phải trình diện Công an cấp xã nơi cư trú mới trong thời hạn nào?", options: { A: "12 giờ", B: "24 giờ", C: "48 giờ", D: "07 ngày" }, ans: "B" },
+      { id: 83, q: "Theo Luật năm 2025, gia đình người sử dụng trái phép chất ma túy có trách nhiệm nào?", options: { A: "Quản lý, giáo dục, ngăn chặn việc sử dụng và cung cấp thông tin cho Công an cấp xã", B: "Che giấu hành vi sử dụng", C: "Tự ý áp dụng biện pháp xử phạt", D: "Không phối hợp với cơ quan chức năng" }, ans: "A" },
+      { id: 84, q: "Thời hạn cai nghiện ma túy lần đầu theo Luật năm 2025 là bao lâu?", options: { A: "12 tháng", B: "18 tháng", C: "24 tháng", D: "36 tháng" }, ans: "C" },
+      { id: 85, q: "Thời hạn cai nghiện ma túy lần thứ hai trở lên theo Luật năm 2025 là bao lâu?", options: { A: "12 tháng", B: "24 tháng", C: "30 tháng", D: "36 tháng" }, ans: "D" },
+      { id: 86, q: "Quy trình cai nghiện ma túy theo Luật năm 2025 bao gồm nội dung nào?", options: { A: "Tiếp nhận, phân loại; điều trị; giáo dục, phục hồi; lao động trị liệu, học nghề; chuẩn bị tái hòa nhập", B: "Chỉ tiếp nhận và điều trị", C: "Chỉ lao động và học nghề", D: "Chỉ tư vấn tâm lý" }, ans: "A" },
+      { id: 87, q: "Luật năm 2025 quy định những hình thức cai nghiện ma túy nào?", options: { A: "Tự nguyện và bắt buộc", B: "Chỉ tự nguyện", C: "Chỉ bắt buộc", D: "Tại nhà và tại bệnh viện" }, ans: "A" },
+      { id: 88, q: "Người nghiện ma túy có nguyện vọng cai nghiện tự nguyện tại cơ sở cai nghiện ma túy công lập, trường giáo dưỡng đăng ký với cơ quan nào?", options: { A: "Công an cấp xã", B: "Tòa án nhân dân khu vực", C: "Sở Giáo dục và Đào tạo", D: "Cơ quan báo chí" }, ans: "A" },
+      { id: 89, q: "Ai quyết định đưa người nghiện ma túy đi cai nghiện tự nguyện tại cơ sở cai nghiện ma túy công lập, trường giáo dưỡng?", options: { A: "Giám đốc Công an cấp tỉnh", B: "Trưởng Công an cấp xã", C: "Chủ tịch UBND cấp xã", D: "Hiệu trưởng trường giáo dưỡng" }, ans: "A" },
+      { id: 90, q: "Theo Luật năm 2025, cơ quan nào quyết định áp dụng biện pháp đưa người nghiện ma túy từ đủ 18 tuổi đi cai nghiện bắt buộc?", options: { A: "Tòa án nhân dân khu vực", B: "Giám đốc Công an cấp tỉnh", C: "Chủ tịch UBND cấp xã", D: "Bộ trưởng Bộ Y tế" }, ans: "A" },
+      { id: 91, q: "Theo Luật năm 2025, việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi đi cai nghiện bắt buộc do cơ quan nào quyết định?", options: { A: "Tòa án nhân dân khu vực", B: "Hiệu trưởng nhà trường", C: "Chủ tịch UBND cấp xã", D: "Trưởng Công an cấp xã" }, ans: "A" },
+      { id: 92, q: "Cơ quan nào quyết định thành lập, giải thể cơ sở cai nghiện ma túy công lập, trường giáo dưỡng theo Luật năm 2025?", options: { A: "Bộ trưởng Bộ Công an", B: "Bộ trưởng Bộ Y tế", C: "Chủ tịch UBND cấp xã", D: "Giám đốc Công an cấp xã" }, ans: "A" },
+      { id: 93, q: "Cơ quan nào cấp, cấp lại, đình chỉ, thu hồi giấy phép hoạt động đối với cơ sở cai nghiện ma túy tư nhân trong địa bàn quản lý?", options: { A: "Giám đốc Công an cấp tỉnh", B: "Bộ trưởng Bộ Công an", C: "Chủ tịch UBND cấp xã", D: "Tòa án nhân dân khu vực" }, ans: "A" },
+      { id: 94, q: "Theo Luật năm 2025, ai đăng ký cung cấp dịch vụ cai nghiện tự nguyện tại gia đình, cộng đồng với Giám đốc Công an cấp tỉnh?", options: { A: "Tổ chức, cá nhân có đủ điều kiện", B: "Bất kỳ cá nhân nào", C: "Chỉ cơ sở y tế công lập", D: "Chỉ tổ chức đoàn thể" }, ans: "A" },
+      { id: 95, q: "Thời hạn cai nghiện tự nguyện tại cơ sở cai nghiện ma túy tư nhân được tính từ thời điểm nào?", options: { A: "Ngày cơ sở lập biên bản tiếp nhận", B: "Ngày xét nghiệm dương tính", C: "Ngày người nghiện tự khai báo", D: "Ngày gia đình nộp hồ sơ" }, ans: "A" },
+      { id: 96, q: "Theo Luật năm 2025, cơ sở cai nghiện tư nhân phải gửi bản sao giấy xác nhận hoàn thành cai nghiện cho Công an cấp xã trong thời hạn nào?", options: { A: "12 giờ", B: "24 giờ", C: "48 giờ", D: "05 ngày" }, ans: "B" },
+      { id: 97, q: "Theo Luật năm 2025, cơ quan nào quyết định cơ sở cai nghiện công lập tiếp nhận người cai nghiện trên phạm vi toàn quốc và điều chuyển giữa các cơ sở thuộc các tỉnh khác nhau?", options: { A: "Cục trưởng Cục Cảnh sát điều tra tội phạm về ma túy", B: "Giám đốc Công an cấp xã", C: "Chủ tịch UBND cấp tỉnh", D: "Bộ trưởng Bộ Y tế" }, ans: "A" },
+      { id: 98, q: "Theo Luật năm 2025, người nước ngoài nghiện ma túy sinh sống tại Việt Nam có trách nhiệm nào?", options: { A: "Đăng ký cai nghiện tự nguyện tại cơ sở cai nghiện theo quy định và chi trả các khoản chi phí liên quan", B: "Được miễn toàn bộ chi phí", C: "Bắt buộc cai nghiện tại gia đình", D: "Không phải thực hiện quy định về cai nghiện" }, ans: "A" },
+      { id: 99, q: "Theo Luật năm 2025, hoạt động vận chuyển chất ma túy, tiền chất được phép phải đáp ứng yêu cầu nào?", options: { A: "Đóng gói, niêm phong theo quy định; bảo đảm an toàn, không thất thoát và chịu sự kiểm tra, giám sát", B: "Chỉ cần có hợp đồng mua bán", C: "Không cần khai báo nếu vận chuyển trong tỉnh", D: "Được tự thay đổi tuyến đường không cần thông báo" }, ans: "A" },
+      { id: 100, q: "Theo Luật năm 2025, hoạt động nhập khẩu, xuất khẩu chất ma túy và tiền chất phải được thực hiện như thế nào?", options: { A: "Phải được cơ quan có thẩm quyền cho phép", B: "Chỉ cần thông báo cho doanh nghiệp vận tải", C: "Doanh nghiệp tự quyết định", D: "Không chịu sự kiểm soát nếu có hóa đơn" }, ans: "A" },
+      { id: 101, q: "Mục đích quan trọng của công tác phòng ngừa ma túy trong cộng đồng là gì?", options: { A: "Chỉ phát hiện người đã nghiện ma túy", B: "Ngăn chặn nguy cơ phát sinh tệ nạn ma túy từ sớm, từ xa", C: "Chỉ xử lý các vụ mua bán ma túy", D: "Chỉ tập trung vào người đã từng vi phạm pháp luật" }, ans: "B" },
+      { id: 102, q: "Tiền chất là gì trong lĩnh vực phòng, chống ma túy?", options: { A: "Chất được sử dụng làm nguyên liệu, dung môi, chất xúc tác trong quá trình sản xuất, điều chế chất ma túy", B: "Chất dinh dưỡng có trong thực phẩm", C: "Chất chỉ được sử dụng trong sản xuất thuốc lá", D: "Chất không có bất kỳ công dụng công nghiệp nào" }, ans: "A" },
+      { id: 103, q: "Vì sao tiền chất cần được kiểm soát chặt chẽ?", options: { A: "Vì tất cả tiền chất đều là chất ma túy", B: "Vì tiền chất chỉ được sử dụng trong lĩnh vực y tế", C: "Vì một số tiền chất có thể bị lợi dụng để sản xuất trái phép chất ma túy", D: "Vì tiền chất không có giá trị trong sản xuất công nghiệp" }, ans: "C" },
+      { id: 104, q: "Hoạt động nào sau đây thuộc hoạt động hợp pháp liên quan đến ma túy khi được cơ quan có thẩm quyền cho phép và quản lý theo quy định?", options: { A: "Mua bán chất ma túy trái phép", B: "Sử dụng chất ma túy không đúng quy định", C: "Vận chuyển ma túy không có giấy phép", D: "Nghiên cứu, kiểm nghiệm chất ma túy phục vụ mục đích hợp pháp" }, ans: "D" },
+      { id: 105, q: "Cơ sở kinh doanh hóa chất có liên quan đến tiền chất cần thực hiện yêu cầu nào?", options: { A: "Kinh doanh tự do, không cần kiểm soát", B: "Thực hiện các quy định về điều kiện kinh doanh, quản lý và sử dụng tiền chất", C: "Chỉ cần thông báo cho khách hàng", D: "Không cần lưu giữ thông tin về hoạt động kinh doanh" }, ans: "B" },
+      { id: 106, q: "Việc quản lý chặt chẽ các loại thuốc gây nghiện, thuốc hướng thần tại cơ sở y tế nhằm mục đích gì?", options: { A: "Ngăn ngừa việc thất thoát, sử dụng sai mục đích và bị lợi dụng để sản xuất, sử dụng trái phép chất ma túy", B: "Tăng số lượng thuốc được bán ra thị trường", C: "Hạn chế mọi hoạt động khám, chữa bệnh", D: "Thay thế việc quản lý dược phẩm thông thường" }, ans: "A" },
+      { id: 107, q: "Khi phát hiện thuốc gây nghiện hoặc thuốc hướng thần bị thất thoát tại cơ sở y tế, đơn vị cần làm gì?", options: { A: "Tự ý bỏ qua nếu số lượng thất thoát ít", B: "Chỉ thông báo cho người bệnh", C: "Báo cáo cơ quan có thẩm quyền và xử lý theo quy định", D: "Tự mua thuốc khác để bù vào số lượng thiếu" }, ans: "C" },
+      { id: 108, q: "Mục đích của việc thống kê, báo cáo tình hình phòng, chống ma túy là gì?", options: { A: "Chỉ để lưu trữ hồ sơ", B: "Chỉ phục vụ công tác thi đua, khen thưởng", C: "Thay thế hoạt động kiểm tra thực tế", D: "Đánh giá tình hình, xác định nguy cơ và phục vụ xây dựng biện pháp phòng, chống ma túy" }, ans: "D" },
+      { id: 109, q: "Vì sao cần tăng cường phối hợp giữa lực lượng Công an, Hải quan và Bộ đội Biên phòng trong phòng, chống ma túy?", options: { A: "Để phân chia địa bàn kinh doanh", B: "Để phát hiện, ngăn chặn và đấu tranh với hoạt động vận chuyển, mua bán ma túy trái phép", C: "Để thay thế chức năng quản lý của chính quyền địa phương", D: "Để hạn chế hoạt động giao thương hợp pháp" }, ans: "B" },
+      { id: 110, q: "Hoạt động hợp tác quốc tế trong phòng, chống ma túy có ý nghĩa gì?", options: { A: "Tăng cường trao đổi thông tin, phối hợp đấu tranh với tội phạm ma túy xuyên quốc gia", B: "Cho phép các quốc gia tự do mua bán chất ma túy", C: "Thay thế toàn bộ hoạt động phòng, chống ma túy trong nước", D: "Chỉ phục vụ hoạt động giao lưu văn hóa" }, ans: "A" },
+      { id: 111, q: "Tội phạm ma túy xuyên quốc gia thường có đặc điểm nào?", options: { A: "Chỉ hoạt động trong phạm vi một thôn, bản", B: "Không có sự liên hệ giữa các đối tượng", C: "Hoạt động qua nhiều quốc gia, địa bàn và có sự móc nối giữa các đối tượng", D: "Chỉ liên quan đến việc sử dụng ma túy cá nhân" }, ans: "C" },
+      { id: 112, q: "Một trong những mục tiêu của việc kiểm soát hoạt động xuất khẩu, nhập khẩu chất ma túy và tiền chất là gì?", options: { A: "Hạn chế mọi hoạt động xuất nhập khẩu", B: "Ngăn chặn việc lợi dụng hoạt động thương mại hợp pháp để vận chuyển, mua bán trái phép", C: "Tăng cường tiêu thụ các sản phẩm có chứa chất gây nghiện", D: "Miễn kiểm tra đối với hàng hóa có nguồn gốc nước ngoài" }, ans: "B" },
+      { id: 113, q: "Khi phát hiện dấu hiệu lợi dụng hoạt động sản xuất, kinh doanh hợp pháp để che giấu hành vi vi phạm về ma túy, cần xử lý như thế nào?", options: { A: "Bỏ qua nếu cơ sở có giấy đăng ký kinh doanh", B: "Chỉ nhắc nhở cơ sở kinh doanh", C: "Tự ý đình chỉ hoạt động mà không cần căn cứ", D: "Kiểm tra, xác minh và xử lý theo thẩm quyền, quy định pháp luật" }, ans: "D" },
+      { id: 114, q: "Tại sao cần tuyên truyền phòng, chống ma túy phù hợp với từng nhóm đối tượng?", options: { A: "Vì mỗi nhóm có đặc điểm, nhận thức và nguy cơ tiếp cận ma túy khác nhau", B: "Vì chỉ người trẻ mới cần được tuyên truyền", C: "Vì nội dung tuyên truyền không cần thống nhất", D: "Vì tuyên truyền chỉ có hiệu quả với người đã nghiện" }, ans: "A" },
+      { id: 115, q: "Nội dung nào cần được ưu tiên trong tuyên truyền phòng, chống ma túy đối với thanh thiếu niên?", options: { A: "Hướng dẫn cách sử dụng các chất gây nghiện", B: "Giới thiệu các địa điểm vui chơi có sử dụng chất kích thích", C: "Trang bị kiến thức nhận diện nguy cơ, kỹ năng từ chối và ý thức chấp hành pháp luật", D: "Khuyến khích tự tìm hiểu các loại ma túy mới bằng cách trải nghiệm" }, ans: "C" },
+      { id: 116, q: "Đâu là một biện pháp giúp xây dựng môi trường học đường an toàn, không có ma túy?", options: { A: "Không quan tâm đến các biểu hiện bất thường trong trường học", B: "Tăng cường giáo dục, quản lý học sinh và phối hợp giữa nhà trường, gia đình, cơ quan chức năng", C: "Chỉ tổ chức tuyên truyền khi xảy ra vụ việc", D: "Giao toàn bộ trách nhiệm phòng, chống ma túy cho học sinh" }, ans: "B" },
+      { id: 117, q: "Vì sao cần lồng ghép nội dung phòng, chống ma túy trong các hoạt động ngoại khóa?", options: { A: "Để giảm thời gian học tập chính khóa", B: "Để thay thế hoàn toàn chương trình giáo dục", C: "Để học sinh chỉ ghi nhớ khẩu hiệu", D: "Giúp kiến thức được truyền tải sinh động, tăng khả năng tiếp nhận và vận dụng vào thực tế" }, ans: "D" },
+      { id: 118, q: "Vai trò của tổ chức Đoàn Thanh niên trong phòng, chống ma túy là gì?", options: { A: "Tổ chức các hoạt động tuyên truyền, giáo dục, vận động đoàn viên, thanh niên tham gia phòng, chống ma túy", B: "Thay thế cơ quan Công an trong điều tra tội phạm", C: "Tự quyết định biện pháp xử lý người nghiện", D: "Quản lý hoạt động cấp phép kinh doanh tiền chất" }, ans: "A" },
+      { id: 119, q: "Hoạt động nào sau đây góp phần phát huy vai trò của người dân trong phòng, chống ma túy tại địa bàn dân cư?", options: { A: "Tự ý kiểm tra nhà ở của người bị nghi ngờ", B: "Công khai danh tính người nghiện trên các nhóm cộng đồng", C: "Tham gia các mô hình tự quản, cung cấp thông tin và phối hợp với lực lượng chức năng", D: "Tự tổ chức xử lý các đối tượng nghi vấn" }, ans: "C" },
+      { id: 120, q: "Mô hình khu dân cư không có ma túy cần được xây dựng trên cơ sở nào?", options: { A: "Chỉ dựa vào hoạt động tuần tra của lực lượng Công an", B: "Sự tham gia của chính quyền, các tổ chức đoàn thể, gia đình và người dân", C: "Chỉ dựa vào cam kết của một số hộ gia đình", D: "Không cần kiểm tra, đánh giá kết quả thực hiện" }, ans: "B" },
+      { id: 121, q: "Theo quy định của Luật Phòng, chống ma túy năm 2025, việc quản lý người sử dụng trái phép chất ma túy tại nơi cư trú nhằm mục đích chủ yếu nào?", options: { A: "Thay thế hoàn toàn hoạt động cai nghiện", B: "Áp dụng hình phạt tù đối với người sử dụng trái phép chất ma túy", C: "Tạo điều kiện để người sử dụng tiếp tục sử dụng có kiểm soát", D: "Giúp người sử dụng trái phép chất ma túy không tiếp tục sử dụng trái phép chất ma túy và phòng ngừa hành vi vi phạm pháp luật." }, ans: "D" },
+      { id: 122, q: "Thời hạn quản lý người sử dụng trái phép chất ma túy theo quy định của Luật Phòng, chống ma túy năm 2025 là bao lâu?", options: { A: "06 tháng", B: "01 năm", C: "02 năm", D: "03 năm" }, ans: "B" },
+      { id: 123, q: "Theo Luật Phòng, chống ma túy năm 2025, cơ quan nào có trách nhiệm quản lý người sử dụng trái phép chất ma túy tại địa phương?", options: { A: "Ủy ban nhân dân cấp xã", B: "Sở Giáo dục và Đào tạo", C: "Tòa án nhân dân tối cao", D: "Cơ quan báo chí địa phương" }, ans: "A" },
+      { id: 124, q: "Khi người sử dụng trái phép chất ma túy thay đổi nơi cư trú, trách nhiệm của họ theo quy định của Luật Phòng, chống ma túy năm 2025 là gì?", options: { A: "Không cần thông báo cho bất kỳ cơ quan nào", B: "Chỉ cần thông báo cho hàng xóm", C: "Thực hiện trách nhiệm thông báo, trình diện theo quy định pháp luật", D: "Chỉ thông báo khi được cơ quan Công an yêu cầu bằng văn bản" }, ans: "C" },
+      { id: 125, q: "Theo Luật Phòng, chống ma túy năm 2025, người sử dụng trái phép chất ma túy có trách nhiệm nào sau đây?", options: { A: "Tự ý rời khỏi nơi cư trú trong thời gian quản lý", B: "Không phải phối hợp với cơ quan chức năng", C: "Được quyền từ chối mọi yêu cầu quản lý hợp pháp", D: "Chấp hành các yêu cầu quản lý theo quy định của pháp luật" }, ans: "D" },
+      { id: 126, q: "Theo Luật Phòng, chống ma túy năm 2025, việc giám sát điện tử được áp dụng đối với những trường hợp nào?", options: { A: "Tất cả người dân trên địa bàn", B: "Người cai nghiện ma túy tự nguyện tại gia đình, cộng đồng; người điều trị nghiện bằng thuốc thay thế và người sau cai nghiện thuộc trường hợp luật quy định", C: "Tất cả học sinh trong trường học", D: "Mọi người có tiền án, tiền sự" }, ans: "B" },
+      { id: 127, q: "Theo Luật Phòng, chống ma túy năm 2025, cơ quan nào có thẩm quyền quyết định việc áp dụng giám sát điện tử đối với các trường hợp thuộc diện luật quy định?", options: { A: "Trưởng Công an cấp xã", B: "Hiệu trưởng trường học", C: "Giám đốc bệnh viện", D: "Chủ tịch Hội đồng nhân dân cấp xã" }, ans: "A" },
+      { id: 128, q: "Cai nghiện ma túy được hiểu là quá trình hướng tới mục tiêu nào?", options: { A: "Chỉ tạm thời ngừng sử dụng chất ma túy", B: "Chỉ cách ly người nghiện khỏi cộng đồng", C: "Hỗ trợ người nghiện dừng sử dụng ma túy, phục hồi sức khỏe, tâm lý, nhận thức và hành vi", D: "Chỉ tổ chức lao động bắt buộc" }, ans: "C" },
+      { id: 129, q: "Theo Luật Phòng, chống ma túy năm 2025, cai nghiện ma túy được thực hiện theo những hình thức nào?", options: { A: "Chỉ cai nghiện tại gia đình", B: "Chỉ cai nghiện tại cơ sở cai nghiện", C: "Chỉ cai nghiện tại cộng đồng", D: "Cai nghiện tự nguyện và cai nghiện bắt buộc theo quy định pháp luật" }, ans: "D" },
+      { id: 130, q: "Theo Luật Phòng, chống ma túy năm 2025, thời hạn cai nghiện ma túy lần đầu tại cơ sở cai nghiện là bao lâu?", options: { A: "06 tháng", B: "24 tháng", C: "36 tháng", D: "48 tháng" }, ans: "B" },
+      { id: 131, q: "Theo Luật Phòng, chống ma túy năm 2025, thời hạn cai nghiện ma túy từ lần thứ hai trở đi tại cơ sở cai nghiện là bao lâu?", options: { A: "06 tháng", B: "12 tháng", C: "36 tháng", D: "48 tháng" }, ans: "C" },
+      { id: 132, q: "Một trong những nội dung quan trọng của quá trình cai nghiện ma túy là gì?", options: { A: "Điều trị, phục hồi sức khỏe và hỗ trợ thay đổi hành vi", B: "Chỉ yêu cầu người nghiện tự cam kết", C: "Chỉ tổ chức lao động mà không cần hỗ trợ y tế", D: "Không cần đánh giá tình trạng sức khỏe" }, ans: "A" },
+      { id: 133, q: "Việc tư vấn tâm lý cho người cai nghiện ma túy có ý nghĩa gì?", options: { A: "Thay thế hoàn toàn điều trị y tế", B: "Giúp người cai nghiện che giấu tình trạng của mình", C: "Chỉ phục vụ việc đánh giá thi đua", D: "Hỗ trợ giải quyết khó khăn tâm lý, củng cố quyết tâm cai nghiện và phòng ngừa tái nghiện" }, ans: "D" },
+      { id: 134, q: "Vì sao cần xây dựng kế hoạch hỗ trợ người sau cai nghiện hòa nhập cộng đồng?", options: { A: "Để người sau cai nghiện không phải thực hiện nghĩa vụ pháp luật", B: "Giúp họ ổn định cuộc sống, tìm kiếm việc làm và hạn chế nguy cơ tái nghiện", C: "Để tách họ khỏi các hoạt động xã hội", D: "Để thay thế trách nhiệm của gia đình" }, ans: "B" },
+      { id: 135, q: "Biện pháp nào có ý nghĩa thiết thực trong hỗ trợ người sau cai nghiện ổn định cuộc sống?", options: { A: "Tạo điều kiện học nghề, tìm việc làm và tiếp cận các hoạt động hỗ trợ xã hội", B: "Hạn chế mọi cơ hội giao tiếp xã hội", C: "Không cho tham gia hoạt động cộng đồng", D: "Công khai thông tin cá nhân của họ" }, ans: "A" },
+      { id: 136, q: "Vì sao người sau cai nghiện cần được hỗ trợ tiếp cận việc làm?", options: { A: "Để miễn trừ mọi trách nhiệm pháp lý", B: "Để không cần tiếp tục quản lý theo quy định", C: "Giúp ổn định thu nhập, xây dựng cuộc sống lành mạnh và giảm nguy cơ tái nghiện", D: "Để thay thế hoàn toàn sự hỗ trợ của gia đình" }, ans: "C" },
+      { id: 137, q: "Theo Luật Phòng, chống ma túy năm 2025, cơ quan nào có thẩm quyền thành lập, giải thể cơ sở cai nghiện ma túy công lập?", options: { A: "Chủ tịch Ủy ban nhân dân cấp xã", B: "Giám đốc Sở Y tế", C: "Giám đốc Công an cấp tỉnh", D: "Bộ trưởng Bộ Công an" }, ans: "D" },
+      { id: 138, q: "Cơ quan nào có thẩm quyền cấp giấy phép hoạt động cai nghiện ma túy đối với cơ sở cai nghiện ma túy tư nhân theo Luật Phòng, chống ma túy năm 2025?", options: { A: "Chủ tịch Ủy ban nhân dân cấp xã", B: "Giám đốc Công an cấp tỉnh", C: "Giám đốc Sở Giáo dục và Đào tạo", D: "Trưởng Công an cấp xã" }, ans: "B" },
+      { id: 139, q: "Theo Luật Phòng, chống ma túy năm 2025, cơ quan nào có thẩm quyền quyết định đưa người nghiện ma túy đi cai nghiện tự nguyện tại cơ sở cai nghiện ma túy công lập, trường giáo dưỡng?", options: { A: "Chủ tịch Ủy ban nhân dân cấp xã", B: "Trưởng Công an cấp xã", C: "Giám đốc Công an cấp tỉnh", D: "Tòa án nhân dân khu vực" }, ans: "C" },
+      { id: 140, q: "Theo Luật Phòng, chống ma túy năm 2025, cơ quan nào quyết định áp dụng biện pháp đưa người nghiện ma túy từ đủ 18 tuổi trở lên đi cai nghiện bắt buộc?", options: { A: "Ủy ban nhân dân cấp xã", B: "Tòa án nhân dân khu vực", C: "Giám đốc Công an cấp tỉnh", D: "Cơ sở cai nghiện ma túy công lập" }, ans: "B" },
+      { id: 141, q: "Theo Luật Phòng, chống ma túy năm 2025, việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi đi cai nghiện bắt buộc do cơ quan nào quyết định?", options: { A: "Chủ tịch Ủy ban nhân dân cấp xã", B: "Giám đốc Công an cấp tỉnh", C: "Tòa án nhân dân khu vực", D: "Hiệu trưởng trường giáo dưỡng" }, ans: "C" },
+      { id: 142, q: "Thời hạn cai nghiện ma túy bắt buộc đối với người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi theo Luật Phòng, chống ma túy năm 2025 là bao lâu?", options: { A: "Từ đủ 03 tháng đến 06 tháng", B: "Từ đủ 06 tháng đến 12 tháng", C: "Từ đủ 12 tháng đến 18 tháng", D: "Từ đủ 18 tháng đến 24 tháng" }, ans: "B" },
+      { id: 143, q: "Theo Luật Phòng, chống ma túy năm 2025, việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi đi cai nghiện bắt buộc có được xác định là biện pháp xử lý hành chính không?", options: { A: "Có, trong mọi trường hợp", B: "Có, nếu người đó đã từng cai nghiện", C: "Chỉ không áp dụng đối với người dưới 15 tuổi", D: "Không, đây không phải là biện pháp xử lý hành chính" }, ans: "D" },
+      { id: 144, q: "Người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi thực hiện cai nghiện bắt buộc tại đâu theo quy định của Luật Phòng, chống ma túy năm 2025?", options: { A: "Tại trường giáo dưỡng hoặc cơ sở cai nghiện ma túy công lập đủ điều kiện", B: "Tại bất kỳ cơ sở kinh doanh dịch vụ nào", C: "Tại nơi cư trú theo yêu cầu của gia đình", D: "Tại cơ sở y tế tư nhân bất kỳ" }, ans: "A" },
+      { id: 145, q: "Theo Luật Phòng, chống ma túy năm 2025, người nghiện ma túy có nguyện vọng cai nghiện tự nguyện tại cơ sở cai nghiện ma túy công lập, trường giáo dưỡng đăng ký với cơ quan nào?", options: { A: "Ủy ban nhân dân cấp tỉnh", B: "Sở Y tế", C: "Công an cấp xã", D: "Tòa án nhân dân khu vực" }, ans: "C" },
+      { id: 146, q: "Trong hồ sơ đăng ký cai nghiện ma túy tự nguyện tại cơ sở cai nghiện ma túy công lập, trường giáo dưỡng, người chưa đủ 18 tuổi cần có thêm ý kiến của ai?", options: { A: "Giáo viên chủ nhiệm", B: "Cha, mẹ, người giám hộ hoặc người đại diện hợp pháp", C: "Trưởng thôn, bản nơi cư trú", D: "Người sử dụng lao động" }, ans: "B" },
+      { id: 147, q: "Theo Luật Phòng, chống ma túy năm 2025, thời hạn tổ chức thi hành quyết định đưa người đi cai nghiện ma túy là bao lâu?", options: { A: "12 giờ", B: "36 giờ", C: "48 giờ", D: "24 giờ" }, ans: "D" },
+      { id: 148, q: "Theo Luật Phòng, chống ma túy năm 2025, ai có trách nhiệm tổ chức thi hành quyết định đưa người nghiện ma túy đi cai nghiện của Tòa án hoặc Giám đốc Công an cấp tỉnh?", options: { A: "Trưởng Công an cấp xã", B: "Chủ tịch Ủy ban nhân dân cấp tỉnh", C: "Giám đốc Sở Y tế", D: "Giám đốc cơ sở cai nghiện ma túy" }, ans: "A" },
+      { id: 149, q: "Theo Luật Phòng, chống ma túy năm 2025, cơ quan nào có thẩm quyền quyết định cơ sở cai nghiện ma túy công lập thuộc phạm vi quản lý của mình tiếp nhận người cai nghiện ma túy tự nguyện, bắt buộc?", options: { A: "Chủ tịch Ủy ban nhân dân cấp xã", B: "Giám đốc Công an cấp tỉnh", C: "Trưởng Công an cấp xã", D: "Giám đốc Sở Y tế" }, ans: "B" },
+      { id: 150, q: "Theo Luật Phòng, chống ma túy năm 2025, cơ quan nào có thẩm quyền quyết định cơ sở cai nghiện ma túy công lập tiếp nhận người cai nghiện tự nguyện, bắt buộc trên phạm vi toàn quốc?", options: { A: "Giám đốc Công an cấp tỉnh", B: "Bộ trưởng Bộ Y tế", C: "Cục trưởng Cục Cảnh sát điều tra tội phạm về ma túy", D: "Chủ tịch Ủy ban nhân dân cấp tỉnh" }, ans: "C" }
+    ];
+
+    // =========================================================
+    // STATE MANAGEMENT
+    // =========================================================
+    let showStudyAnswers = true;
+    let selectedPacketSize = 30;
+    let quizQuestions = [];
+    let currentQuizIndex = 0;
+    let timerInterval = null;
+    let timeLeft = 15;
+    let isTimerEnabled = false;
+
+    // =========================================================
+    // TAB NAVIGATION
+    // =========================================================
+    function switchTab(tabName) {
+      // Stop quiz timer if leaving quiz tab
+      if (tabName !== 'quiz' && timerInterval) {
+        clearInterval(timerInterval);
+      }
+
+      ['study', 'quiz', 'plan'].forEach(name => {
+        const view = document.getElementById(`view-${name}`);
+        const btn = document.getElementById(`tab-btn-${name}`);
+        if (name === tabName) {
+          view.classList.remove('hidden');
+          btn.classList.remove('bg-white/10', 'text-white', 'hover:bg-white/20');
+          btn.classList.add('bg-yellow-400', 'text-red-950', 'shadow-md');
+        } else {
+          view.classList.add('hidden');
+          btn.classList.remove('bg-yellow-400', 'text-red-950', 'shadow-md');
+          btn.classList.add('bg-white/10', 'text-white', 'hover:bg-white/20');
+        }
+      });
+    }
+
+    // =========================================================
+    // TAB 1: STUDY ALL 150 QUESTIONS
+    // =========================================================
+    function renderStudyList(items) {
+      const container = document.getElementById('study-list');
+      document.getElementById('study-count-label').textContent = `Hiển thị ${items.length} / ${QUESTION_BANK.length} câu hỏi`;
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl p-10 text-center border border-slate-200 text-slate-500">
+            Không tìm thấy câu hỏi nào phù hợp với từ khóa tìm kiếm.
+          </div>`;
+        return;
+      }
+
+      const html = items.map(item => {
+        const optsHtml = ['A', 'B', 'C', 'D'].map(letter => {
+          const isCorrect = item.ans === letter;
+          if (isCorrect && showStudyAnswers) {
+            return `
+              <div class="p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-emerald-950 font-bold flex items-start gap-2.5 shadow-2xs">
+                <span class="w-6 h-6 rounded-lg bg-emerald-600 text-white text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">${letter}</span>
+                <span class="flex-1 text-sm sm:text-[15px] leading-snug">${item.options[letter]}</span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-600 text-white text-[11px] font-bold shrink-0">
+                  ✓ ĐÚNG
+                </span>
+              </div>
+            `;
+          } else {
+            return `
+              <div class="p-3 rounded-xl bg-slate-50/80 border border-slate-200 text-slate-700 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-lg bg-slate-200 text-slate-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${letter}</span>
+                <span class="flex-1 text-sm sm:text-[15px] leading-snug">${item.options[letter]}</span>
+              </div>
+            `;
+          }
+        }).join('');
+
+        return `
+          <article id="study-q-${item.id}" class="bg-white rounded-2xl shadow-xs border border-slate-200 p-4 sm:p-6 transition hover:border-slate-300">
+            <div class="flex items-start gap-3 mb-3.5">
+              <span class="px-2.5 py-1 rounded-lg bg-red-800 text-white text-xs font-extrabold shrink-0 mt-0.5">
+                Câu ${item.id}
+              </span>
+              <h3 class="text-base sm:text-[17px] font-bold text-slate-900 leading-snug">
+                ${item.q}
+              </h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              ${optsHtml}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      container.innerHTML = html;
+    }
+
+    function toggleStudyAnswers() {
+      showStudyAnswers = !showStudyAnswers;
+      const btn = document.getElementById('toggle-highlight-btn');
+      const txt = document.getElementById('toggle-highlight-text');
+
+      if (showStudyAnswers) {
+        btn.className = "inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition";
+        txt.textContent = "Đang hiện đáp án đúng";
+      } else {
+        btn.className = "inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-50 text-amber-800 border border-amber-300 hover:bg-amber-100 transition";
+        txt.textContent = "Đang ẩn đáp án (Tự kiểm tra)";
+      }
+      filterStudyQuestions();
+    }
+
+    function filterStudyQuestions() {
+      const keyword = document.getElementById('study-search').value.trim().toLowerCase();
+      const topic = document.getElementById('study-topic').value;
+
+      const filtered = QUESTION_BANK.filter(item => {
+        if (topic === 'part1' && item.id > 60) return false;
+        if (topic === 'part2' && item.id <= 60) return false;
+
+        if (!keyword) return true;
+        const inQ = item.q.toLowerCase().includes(keyword) || `câu ${item.id}`.includes(keyword);
+        const inOpts = Object.values(item.options).some(opt => opt.toLowerCase().includes(keyword));
+        return inQ || inOpts;
+      });
+
+      renderStudyList(filtered);
+    }
+
+    function jumpToQuestion() {
+      const num = parseInt(document.getElementById('study-jump').value, 10);
+      if (isNaN(num) || num < 1 || num > 150) return;
+
+      // Reset filters so question is visible
+      document.getElementById('study-search').value = '';
+      document.getElementById('study-topic').value = 'all';
+      renderStudyList(QUESTION_BANK);
+
+      const el = document.getElementById(`study-q-${num}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.classList.add('ring-2', 'ring-yellow-400');
+        setTimeout(() => el.classList.remove('ring-2', 'ring-yellow-400'), 2000);
+      }
+    }
+
+    function resetStudyFilters() {
+      document.getElementById('study-search').value = '';
+      document.getElementById('study-topic').value = 'all';
+      document.getElementById('study-jump').value = '';
+      renderStudyList(QUESTION_BANK);
+    }
+
+    // =========================================================
+    // TAB 2: PRACTICE QUIZ (SHUFFLED OPTIONS & INSTANT FEEDBACK)
+    // =========================================================
+    function selectPacket(count) {
+      selectedPacketSize = count;
+      document.querySelectorAll('.packet-btn').forEach(btn => {
+        const c = parseInt(btn.getAttribute('data-count'), 10);
+        if (c === count) {
+          btn.classList.remove('border-slate-200');
+          btn.classList.add('border-red-700', 'bg-red-50/70');
+        } else {
+          btn.classList.remove('border-red-700', 'bg-red-50/70');
+          btn.classList.add('border-slate-200');
+        }
+      });
+    }
+
+    // Fisher-Yates shuffle
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function buildShuffledQuizItem(rawItem) {
+      const letters = ['A', 'B', 'C', 'D'];
+      const shuffledOriginalLetters = shuffleArray(letters);
+      const displayLetters = ['A', 'B', 'C', 'D'];
+
+      const shuffledOptions = displayLetters.map((dispLetter, idx) => {
+        const origLetter = shuffledOriginalLetters[idx];
+        return {
+          displayLetter: dispLetter,
+          text: rawItem.options[origLetter],
+          isCorrect: origLetter === rawItem.ans
+        };
+      });
+
+      return {
+        originalId: rawItem.id,
+        q: rawItem.q,
+        options: shuffledOptions,
+        userChoiceIndex: null, // null = unanswered, -1 = timeout
+        isAnswered: false,
+        isCorrect: false
+      };
+    }
+
+    function startQuiz(customSourceList = null) {
+      const scope = document.getElementById('quiz-scope').value;
+      const timerMode = document.getElementById('quiz-timer-mode').value;
+      isTimerEnabled = (timerMode === '15s');
+
+      let pool = customSourceList;
+      if (!pool) {
+        pool = QUESTION_BANK.filter(item => {
+          if (scope === 'part1') return item.id <= 60;
+          if (scope === 'part2') return item.id > 60;
+          return true;
+        });
+        pool = shuffleArray(pool).slice(0, Math.min(selectedPacketSize, pool.length));
+      } else {
+        pool = shuffleArray(pool);
+      }
+
+      quizQuestions = pool.map(buildShuffledQuizItem);
+      currentQuizIndex = 0;
+
+      document.getElementById('quiz-setup').classList.add('hidden');
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-active').classList.remove('hidden');
+
+      renderQuizPalette();
+      renderCurrentQuizQuestion();
+    }
+
+    function startQuestionTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      const timerBox = document.getElementById('timer-box');
+      const timerDisplay = document.getElementById('timer-display');
+
+      if (!isTimerEnabled) {
+        timerBox.classList.add('hidden');
+        timerBox.classList.remove('flex');
+        return;
+      }
+
+      const currentItem = quizQuestions[currentQuizIndex];
+      if (currentItem.isAnswered) {
+        timerBox.classList.add('hidden');
+        timerBox.classList.remove('flex');
+        return;
+      }
+
+      timeLeft = 15;
+      timerBox.classList.remove('hidden');
+      timerBox.classList.add('flex');
+      timerDisplay.textContent = `${timeLeft}s`;
+
+      timerInterval = setInterval(() => {
+        timeLeft--;
+        timerDisplay.textContent = `${timeLeft}s`;
+        if (timeLeft <= 0) {
+          clearInterval(timerInterval);
+          handleTimeout();
+        }
+      }, 1000);
+    }
+
+    function handleTimeout() {
+      const item = quizQuestions[currentQuizIndex];
+      if (item.isAnswered) return;
+      item.isAnswered = true;
+      item.userChoiceIndex = -1;
+      item.isCorrect = false;
+      renderCurrentQuizQuestion();
+      renderQuizPalette();
+    }
+
+    function selectQuizAnswer(optIndex) {
+      const item = quizQuestions[currentQuizIndex];
+      if (item.isAnswered) return; // Already locked
+
+      if (timerInterval) clearInterval(timerInterval);
+
+      item.isAnswered = true;
+      item.userChoiceIndex = optIndex;
+      item.isCorrect = item.options[optIndex].isCorrect;
+
+      renderCurrentQuizQuestion();
+      renderQuizPalette();
+    }
+
+    function renderCurrentQuizQuestion() {
+      const total = quizQuestions.length;
+      const item = quizQuestions[currentQuizIndex];
+
+      // Update live counters
+      const correctCount = quizQuestions.filter(q => q.isAnswered && q.isCorrect).length;
+      const wrongCount = quizQuestions.filter(q => q.isAnswered && !q.isCorrect).length;
+      document.getElementById('live-correct').textContent = correctCount;
+      document.getElementById('live-wrong').textContent = wrongCount;
+
+      document.getElementById('quiz-progress-badge').textContent = `Câu ${currentQuizIndex + 1} / ${total}`;
+      document.getElementById('quiz-original-id').textContent = `Mã câu đề cương: #${item.originalId}`;
+      document.getElementById('quiz-question-text').textContent = item.q;
+
+      const optionsContainer = document.getElementById('quiz-options-container');
+      optionsContainer.innerHTML = item.options.map((opt, idx) => {
+        let btnClass = "w-full text-left p-3.5 sm:p-4 rounded-xl border-2 transition flex items-start gap-3 ";
+        let badgeClass = "w-7 h-7 rounded-lg text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 ";
+        let statusTag = "";
+
+        if (!item.isAnswered) {
+          btnClass += "border-slate-200 hover:border-red-600 hover:bg-red-50/40 cursor-pointer bg-white";
+          badgeClass += "bg-slate-100 text-slate-700";
+        } else {
+          btnClass += "cursor-default ";
+          if (opt.isCorrect) {
+            btnClass += "border-emerald-500 bg-emerald-50 text-emerald-950 font-bold shadow-2xs";
+            badgeClass += "bg-emerald-600 text-white";
+            statusTag = `<span class="px-2 py-0.5 rounded bg-emerald-600 text-white text-[11px] font-bold shrink-0">✓ ĐÚNG</span>`;
+          } else if (item.userChoiceIndex === idx) {
+            btnClass += "border-rose-500 bg-rose-50 text-rose-950 font-semibold";
+            badgeClass += "bg-rose-600 text-white";
+            statusTag = `<span class="px-2 py-0.5 rounded bg-rose-600 text-white text-[11px] font-bold shrink-0">✕ BẠN CHỌN</span>`;
+          } else {
+            btnClass += "border-slate-200 bg-slate-50/60 text-slate-500 opacity-75";
+            badgeClass += "bg-slate-200 text-slate-500";
+          }
+        }
+
+        return `
+          <button type="button" onclick="selectQuizAnswer(${idx})" ${item.isAnswered ? 'disabled' : ''} class="${btnClass}">
+            <span class="${badgeClass}">${opt.displayLetter}</span>
+            <span class="flex-1 text-sm sm:text-[15px] leading-snug">${opt.text}</span>
+            ${statusTag}
+          </button>
+        `;
+      }).join('');
+
+      // Instant feedback message
+      const fbBox = document.getElementById('instant-feedback');
+      if (item.isAnswered) {
+        fbBox.classList.remove('hidden');
+        const rightOpt = item.options.find(o => o.isCorrect);
+        if (item.isCorrect) {
+          fbBox.className = "mt-5 p-4 rounded-xl border border-emerald-300 bg-emerald-50 text-emerald-900 text-sm font-semibold flex items-center gap-2.5";
+          fbBox.innerHTML = `<span class="text-lg">🎉</span> <span>Chính xác! Đáp án <strong>${rightOpt.displayLetter}</strong> là câu trả lời đúng.</span>`;
+        } else if (item.userChoiceIndex === -1) {
+          fbBox.className = "mt-5 p-4 rounded-xl border border-amber-300 bg-amber-50 text-amber-950 text-sm font-semibold flex items-center gap-2.5";
+          fbBox.innerHTML = `<span class="text-lg">⏰</span> <span>Hết 15 giây suy nghĩ! Đáp án đúng là <strong>${rightOpt.displayLetter}. ${rightOpt.text}</strong></span>`;
+        } else {
+          fbBox.className = "mt-5 p-4 rounded-xl border border-rose-300 bg-rose-50 text-rose-950 text-sm font-semibold flex items-center gap-2.5";
+          fbBox.innerHTML = `<span class="text-lg">⚠️</span> <span>Chưa chính xác! Đáp án đúng là <strong>${rightOpt.displayLetter}. ${rightOpt.text}</strong></span>`;
+        }
+      } else {
+        fbBox.classList.add('hidden');
+      }
+
+      // Nav buttons state
+      document.getElementById('btn-prev-q').disabled = (currentQuizIndex === 0);
+      const nextBtnText = document.getElementById('btn-next-text');
+      if (currentQuizIndex === total - 1) {
+        nextBtnText.textContent = "Xem kết quả tổng kết";
+      } else {
+        nextBtnText.textContent = "Câu tiếp theo";
+      }
+
+      startQuestionTimer();
+    }
+
+    function renderQuizPalette() {
+      const answeredCount = quizQuestions.filter(q => q.isAnswered).length;
+      document.getElementById('palette-answered-count').textContent = `${answeredCount}/${quizQuestions.length} đã làm`;
+
+      const palette = document.getElementById('quiz-palette');
+      palette.innerHTML = quizQuestions.map((q, idx) => {
+        let cls = "h-9 rounded-lg text-xs font-bold transition flex items-center justify-center border ";
+        if (idx === currentQuizIndex) {
+          cls += "ring-2 ring-yellow-400 ";
+        }
+
+        if (!q.isAnswered) {
+          cls += "bg-slate-100 border-slate-200 text-slate-700 hover:bg-slate-200";
+        } else if (q.isCorrect) {
+          cls += "bg-emerald-500 border-emerald-600 text-white";
+        } else {
+          cls += "bg-rose-500 border-rose-600 text-white";
+        }
+
+        return `<button type="button" onclick="goToQuizQuestion(${idx})" class="${cls}">${idx + 1}</button>`;
+      }).join('');
+    }
+
+    function goToQuizQuestion(idx) {
+      currentQuizIndex = idx;
+      renderCurrentQuizQuestion();
+      renderQuizPalette();
+    }
+
+    function prevQuestion() {
+      if (currentQuizIndex > 0) {
+        currentQuizIndex--;
+        renderCurrentQuizQuestion();
+        renderQuizPalette();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentQuizIndex < quizQuestions.length - 1) {
+        currentQuizIndex++;
+        renderCurrentQuizQuestion();
+        renderQuizPalette();
+      } else {
+        finishQuizEarly();
+      }
+    }
+
+    function finishQuizEarly() {
+      if (timerInterval) clearInterval(timerInterval);
+
+      const total = quizQuestions.length;
+      const correct = quizQuestions.filter(q => q.isAnswered && q.isCorrect).length;
+      const wrongOrSkipped = total - correct;
+      const percent = Math.round((correct / total) * 100);
+
+      document.getElementById('quiz-active').classList.add('hidden');
+      document.getElementById('quiz-result').classList.remove('hidden');
+
+      document.getElementById('result-subtitle').textContent = `Hoàn thành gói ${total} câu hỏi trắc nghiệm`;
+      document.getElementById('res-correct').textContent = correct;
+      document.getElementById('res-wrong').textContent = wrongOrSkipped;
+      document.getElementById('res-score').textContent = `${percent}%`;
+
+      // Wrong questions review
+      const wrongList = quizQuestions.filter(q => !q.isCorrect);
+      const retryBtn = document.getElementById('btn-retry-wrong');
+      const reviewSection = document.getElementById('wrong-review-section');
+      const reviewListEl = document.getElementById('wrong-review-list');
+
+      if (wrongList.length > 0) {
+        retryBtn.classList.remove('hidden');
+        reviewSection.classList.remove('hidden');
+        reviewListEl.innerHTML = wrongList.map(item => {
+          const rightOpt = item.options.find(o => o.isCorrect);
+          const userOpt = (item.userChoiceIndex !== null && item.userChoiceIndex >= 0)
+            ? item.options[item.userChoiceIndex]
+            : null;
+
+          return `
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-2xs space-y-2">
+              <div class="text-xs font-bold text-slate-400">Mã câu đề cương: #${item.originalId}</div>
+              <div class="font-bold text-slate-900 text-sm sm:text-base">${item.q}</div>
+              <div class="text-xs sm:text-sm text-rose-700 bg-rose-50 px-3 py-2 rounded-xl border border-rose-200">
+                <strong>Bạn chọn:</strong> ${userOpt ? `${userOpt.displayLetter}. ${userOpt.text}` : 'Chưa trả lời / Hết giờ'}
+              </div>
+              <div class="text-xs sm:text-sm text-emerald-800 bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">
+                <strong>Đáp án đúng:</strong> ${rightOpt.displayLetter}. ${rightOpt.text}
+              </div>
+            </div>
+          `;
+        }).join('');
+      } else {
+        retryBtn.classList.add('hidden');
+        reviewSection.classList.add('hidden');
+      }
+    }
+
+    function retryWrongQuestions() {
+      const wrongOriginalIds = quizQuestions.filter(q => !q.isCorrect).map(q => q.originalId);
+      const rawWrongItems = QUESTION_BANK.filter(item => wrongOriginalIds.includes(item.id));
+      if (rawWrongItems.length > 0) {
+        startQuiz(rawWrongItems);
+      }
+    }
+
+    function resetToSetup() {
+      if (timerInterval) clearInterval(timerInterval);
+      document.getElementById('quiz-active').classList.add('hidden');
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-setup').classList.remove('hidden');
+    }
+
+    // Initialize on load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderStudyList(QUESTION_BANK);
+    });
+  </script>
+</body>
+</html>
